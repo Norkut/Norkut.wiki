@@ -420,7 +420,53 @@ Al final la función ValidaFormulario quedaría de la siguiente forma:
 
 	alert("FORMULARIO VALIDADO CORRECTAMENTE");
 	return true;
-}
+    }
+
+
+
 
 `
 
+Ahora debemos crear un documento main.js que es el que asignará al submit del formulario a la función que hemos creado, esto apenas se abra el el archivo html con los campos que queremos validar. 
+
+Quedaría de la siguiente forma:
+
+`
+
+
+
+
+    $(document).ready(function(){
+	var formulario = $('#form-tabs');	
+
+	$(formulario).submit(function(e){
+		//Devuelve true o false si el formulario está validado.
+		if(!ValidaFormulario(formulario))
+			alert("Hay errores en algunos campos de formulario, por favor revise sus datos.");
+		
+		return ValidaFormulario(formulario);
+	});
+
+    });
+
+
+
+`
+Por último en nuestro documento Html llamar a nuestros archivos js
+
+`
+
+
+
+
+         <script src="js/jquery.min.js"></script>
+	     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+	     <script src="js/validacion.js"></script>
+	     <script src="js/main.js"></script>
+
+
+
+
+
+
+`
