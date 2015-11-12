@@ -470,3 +470,5 @@ Por último en nuestro documento Html llamar a nuestros archivos js
 
 
 `
+
+Para concluir debemos siempre tener en cuenta que nuestros campos de texto tienen que tener siempre la propiedad type porque es la que va a indicar el tipo de variable con el cual se está trabajando en el input, también agregarle el data-validation, ya que con este se puede saber que tipo de expresión regular se requiere validar en el campo
